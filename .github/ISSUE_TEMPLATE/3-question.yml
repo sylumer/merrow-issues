@@ -1,0 +1,25 @@
+name: Ask a question
+description: How to do something in Merrow, or how something works.
+labels: [question]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The [guides](https://merrow.thoughtasylum.com/docs/) may already have the answer. For how to write a kind of
+        diagram, try Help → Merrow Reference. Issues are public, so **leave out anything private**.
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+      description: What you're trying to do, and where you got stuck.
+    validations:
+      required: true
+  - type: textarea
+    id: tried
+    attributes:
+      label: What you've tried or read
+  - type: input
+    id: merrow
+    attributes:
+      label: Merrow version
+      description: If it matters. In Merrow, choose Merrow → About Merrow.

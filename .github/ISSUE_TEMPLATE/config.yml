@@ -3,3 +3,6 @@ contact_links:
   - name: Troubleshooting guide
     url: https://merrow.thoughtasylum.com/docs/troubleshooting/
     about: What Merrow's error messages mean, and what to do about them.
+  - name: Report a security problem privately
+    url: https://github.com/sylumer/merrow-support/security/advisories/new
+    about: For a way around Merrow's own protections. Please don't use a public issue for this.

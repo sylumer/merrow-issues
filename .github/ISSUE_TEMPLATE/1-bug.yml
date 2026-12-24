@@ -23,6 +23,7 @@ body:
         flowchart TD
           a[Start] --> b[Finish]
       render: text
+  # Merrow fills in the next two from Help > Report a Problem, so keep their ids.
   - type: input
     id: merrow
     attributes:
@@ -42,3 +43,7 @@ body:
     attributes:
       label: Mermaid engine version
       description: Only if you changed it in Settings → Engine.
+  - type: textarea
+    id: extras
+    attributes:
+      label: Screenshots or anything else
